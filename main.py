@@ -1,5 +1,12 @@
 import os
 
+# The CAPTCHA line: the machine's voice, suspicious and smug.
+# Select all squares is the familiar command.
+# No, not those is the arbitrary power move.
+# Negotiating with a grid is the human humiliation.
+# Permission to log in is what is really being sold.
+# One line, under the 200 character gate.
+
 LINE = (
     "Select all squares with traffic lights. No, not those. I just enjoy "
     "watching a grown adult negotiate with a grid for permission to log in."
